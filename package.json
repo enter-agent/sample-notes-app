@@ -1,0 +1,15 @@
+{
+  "name": "sample-notes-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A very small notes app for trying things out",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
